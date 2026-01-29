@@ -1,0 +1,46 @@
+# Market Data QC Toolkit - Default Configuration
+# =============================================
+
+# Tickers to analyze (equities/ETFs as multi-asset proxies)
+tickers:
+  - SPY   # S&P 500 ETF (US Large Cap)
+  - QQQ   # Nasdaq 100 ETF (Tech)
+  - IWM   # Russell 2000 ETF (Small Cap)
+  - EFA   # MSCI EAFE ETF (International Developed)
+  - EEM   # MSCI Emerging Markets ETF
+  - TLT   # 20+ Year Treasury ETF (Bonds)
+  - GLD   # Gold ETF (Commodities)
+
+# Date range
+start_date: "2019-01-01"
+end_date: "2024-12-31"
+
+# Data source: "yfinance" (recommended) or "stooq"
+data_source: "yfinance"
+
+# Caching
+cache_enabled: true
+cache_dir: "data/cache"
+
+# Outlier detection parameters
+outlier_mad_threshold: 3.5      # MAD multiplier for outlier detection
+outlier_iqr_multiplier: 1.5     # IQR multiplier (1.5 = standard, 3.0 = extreme)
+outlier_zscore_window: 20       # Rolling window for z-score
+outlier_zscore_threshold: 3.0   # Z-score threshold
+
+# Stale price detection
+stale_tolerance: 0.00000001     # Tolerance for "unchanged" price (1e-8)
+stale_min_consecutive: 3        # Minimum consecutive stale days to flag
+
+# Variance break detection
+variance_window: 20             # Rolling window for variance calculation
+variance_ratio_threshold: 2.0   # Ratio threshold for regime change
+
+# Imputation
+imputation_method: "ffill"      # Options: ffill, linear, seasonal
+
+# Output
+output_dir: "output"
+output_formats:
+  - csv
+  - json

@@ -1,0 +1,4 @@
+ticker,data_points,start_date,end_date,mad_flagged,mad_pct,iqr_flagged,iqr_pct,zscore_flagged,zscore_pct,total_outliers,stale_flagged,stale_pct,variance_breaks,missing_count,missing_pct,vol_before,vol_after,vol_change_pct
+SPY,1509,2019-01-02,2024-12-30,0,0.0,0,0.0,5,0.33,5,0,0.0,310,55,3.52,0.1984,0.1984,0.0
+QQQ,1509,2019-01-02,2024-12-30,0,0.0,0,0.0,2,0.13,2,0,0.0,258,55,3.52,0.2434,0.2434,0.0
+AAPL,1509,2019-01-02,2024-12-30,0,0.0,0,0.0,8,0.53,8,0,0.0,180,55,3.52,0.3085,0.3085,0.0

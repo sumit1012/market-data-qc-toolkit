@@ -1,0 +1,14 @@
+-r requirements.txt
+
+# Testing
+pytest>=8.0.0
+pytest-cov>=4.1.0
+
+# Code quality
+ruff>=0.3.0
+black>=24.0.0
+pre-commit>=3.6.0
+
+# Type checking (OPTIONAL)
+mypy>=1.8.0
+pandas-stubs>=2.0.0
